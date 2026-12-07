@@ -41,7 +41,7 @@ node tools/run_sim.mjs         # all 8 ignition cases + sensitivity → results/
 ```
 
 ```bash
-python3 tools/make_docs.py && python3 tools/docs_html.py   # Stage A documents → docs/*.md, web/docs.html
+python3 tools/make_docs.py && python3 tools/make_drawings.py && python3 tools/docs_html.py   # Stage A documents → docs/*.md, web/docs.html
 ```
 
 ```bash
@@ -60,6 +60,7 @@ docs/                 Stage A documents (Markdown)
   A3_SBS-PP-001_Plot_Plan_Compliance.md        coordinates + OISD-144 / API 2510 checklist
   A4_SBS-PES-001_Piping_Equipment_Schedule.md  line list, racks, ROVs, equipment
   A5_SBS-CCB-001_Consequence_Basis_Results.md  methods, equations, timelines, results, sensitivity
+  drawings/           SBS-DWG-001 plot plan, SBS-DWG-002 sphere GA, SBS-DWG-003 consequence map (SVG)
 web/                  viewer source (served as-is)
   index.html          UI
   layout.json         THE single layout file (all geometry, design data, scenario); every unit has doc/source/confidence
@@ -70,7 +71,7 @@ web/                  viewer source (served as-is)
   docs.html           Stage A documents rendered for the browser
   vendor/three/       three.js r160 (MIT) vendored for offline use
 results/              design_calcs.json, timeline_<sphere>.json, summary.json, sensitivity.json
-tools/                engineering.py, run_sim.mjs, make_docs.py, docs_html.py, bundle.py
+tools/                engineering.py, run_sim.mjs, make_docs.py, make_drawings.py, docs_html.py, bundle.py
 dist/                 standalone.html (+ docs.html)
 ```
 

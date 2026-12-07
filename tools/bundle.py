@@ -34,7 +34,7 @@ html = html.replace('<script type="module" src="viewer.js"></script>',
                     '<script id="layout-data" type="application/json">' + layout.replace("</", "<\\/") + '</script>\n<script type="module">import "app/viewer.js";</script>')
 os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)
 html = html.replace('href="docs.html"', 'href="docs.html" title="docs.html sits next to this file in dist/"')
-import shutil; shutil.copy(os.path.join(WEB, "docs.html"), os.path.join(ROOT, "dist", "docs.html"))
+import shutil; shutil.copy(os.path.join(WEB, "docs.html"), os.path.join(ROOT, "dist", "docs.html")); shutil.copytree(os.path.join(WEB, "drawings"), os.path.join(ROOT, "dist", "drawings"), dirs_exist_ok=True)
 out = os.path.join(ROOT, "dist", "standalone.html")
 open(out, "w", encoding="utf8").write(html)
 print(out, f"{os.path.getsize(out)/1e6:.2f} MB", len(imap), "modules")
