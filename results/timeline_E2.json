@@ -1,0 +1,1378 @@
+{
+ "ignition": "E2",
+ "events": [
+  {
+   "t": 0,
+   "type": "ignition",
+   "sphere": "E2",
+   "text": "Liquid release at bottom outlet of E2 ignites. Pool fire 20 m diameter under the sphere. Water-spray deluge does not operate.",
+   "poolD": 20,
+   "flameH": 37.64713729998191,
+   "SEP_kW": 30.886154394729502
+  },
+  {
+   "t": 0,
+   "type": "note",
+   "sphere": "E2",
+   "text": "Flame height 38 m (Thomas). The E2 shell (top at 23.6 m) is fully engulfed."
+  },
+  {
+   "t": 291,
+   "type": "jacket",
+   "sphere": "E2",
+   "text": "E2: aluminium jacket melts and PUF insulation burns away (non-fire-rated system). Bare shell now exposed."
+  },
+  {
+   "t": 1309,
+   "type": "wall",
+   "sphere": "E2",
+   "text": "E2: vapour-space wall reaches 300 °C; liquid level 78 %, steel strength 100 % of ambient."
+  },
+  {
+   "t": 1615,
+   "type": "psv",
+   "sphere": "E2",
+   "text": "E2: PSV lifts at 22.0 barg. Vapour relieved to the flare header."
+  },
+  {
+   "t": 2254,
+   "type": "wall",
+   "sphere": "E2",
+   "text": "E2: vapour-space wall reaches 500 °C; liquid level 80 %, steel strength 78 % of ambient."
+  },
+  {
+   "t": 2296,
+   "type": "psv_cap",
+   "sphere": "E2",
+   "text": "E2: relief demand 62 kg/s (whole engulfed wetted area) exceeds the capacity sized on the API 521 equator-limited wetted area. Pressure climbs within the fire accumulation."
+  },
+  {
+   "t": 3033,
+   "type": "jacket",
+   "sphere": "E1",
+   "text": "E1: aluminium jacket melts and PUF insulation burns away (non-fire-rated system). Bare shell now exposed."
+  },
+  {
+   "t": 3033,
+   "type": "jacket",
+   "sphere": "E3",
+   "text": "E3: aluminium jacket melts and PUF insulation burns away (non-fire-rated system). Bare shell now exposed."
+  },
+  {
+   "t": 3125,
+   "type": "rupture",
+   "sphere": "E2",
+   "text": "E2 shell fails (overheated vapour-space wall 616 °C, stress 149 MPa ≥ strength 149 MPa). Contents at 24.6 barg, -19.5 °C, 1022 t.",
+   "cause": "overheated vapour-space wall 616 °C, stress 149 MPa ≥ strength 149 MPa"
+  },
+  {
+   "t": 3125,
+   "type": "bleve",
+   "sphere": "E2",
+   "text": "BLEVE of E2: flash fraction 47 %, expansion energy 62.7 GJ (13.4 t TNT-eq. incl. ground reflection).",
+   "E_GJ": 62.743492964461105,
+   "W_TNT": 13406.729265910493
+  },
+  {
+   "t": 3125.0458489338116,
+   "type": "blast",
+   "sphere": "E1",
+   "text": "Blast from E2 reaches E1 (28 m): 248 kPa side-on. Damage probability: blast 100 %, fragment hit 38 %.",
+   "from": "E2",
+   "kPa": 247.94002500252083,
+   "Pb": 0.9999999998865928,
+   "Pf": 0.3824679050620525
+  },
+  {
+   "t": 3125.0458489338116,
+   "type": "blast",
+   "sphere": "E3",
+   "text": "Blast from E2 reaches E3 (28 m): 248 kPa side-on. Damage probability: blast 100 %, fragment hit 38 %.",
+   "from": "E2",
+   "kPa": 247.94002500252083,
+   "Pb": 0.9999999998865928,
+   "Pf": 0.3824679050620525
+  },
+  {
+   "t": 3125.105087831873,
+   "type": "blast",
+   "sphere": "E4",
+   "text": "Blast from E2 reaches E4 (56 m): 161 kPa side-on. Damage probability: blast 100 %, fragment hit 21 %.",
+   "from": "E2",
+   "kPa": 160.57650544908591,
+   "Pb": 0.9999959300007123,
+   "Pf": 0.20811938537638597
+  },
+  {
+   "t": 3125.2,
+   "type": "fragments",
+   "sphere": "E2",
+   "text": "10 large shell fragments projected; initial velocity ≈ 94 m/s, maximum range (no drag) ≈ 908 m."
+  },
+  {
+   "t": 3125.2170002541698,
+   "type": "blast",
+   "sphere": "L2",
+   "text": "Blast from E2 reaches L2 (91 m): 53 kPa side-on. Damage probability: blast 35 %, fragment hit 13 %.",
+   "from": "E2",
+   "kPa": 52.545526072727554,
+   "Pb": 0.35370175512193447,
+   "Pf": 0.1293751682371198
+  },
+  {
+   "t": 3125.2303322496296,
+   "type": "blast",
+   "sphere": "L1",
+   "text": "Blast from E2 reaches L1 (95 m): 48 kPa side-on. Damage probability: blast 22 %, fragment hit 12 %.",
+   "from": "E2",
+   "kPa": 47.858238730051234,
+   "Pb": 0.2177170313987025,
+   "Pf": 0.12336890764705388
+  },
+  {
+   "t": 3125.2303322496296,
+   "type": "blast",
+   "sphere": "L3",
+   "text": "Blast from E2 reaches L3 (95 m): 48 kPa side-on. Damage probability: blast 22 %, fragment hit 12 %.",
+   "from": "E2",
+   "kPa": 47.858238730051234,
+   "Pb": 0.2177170313987025,
+   "Pf": 0.12336890764705388
+  },
+  {
+   "t": 3125.2666848408144,
+   "type": "blast",
+   "sphere": "L4",
+   "text": "Blast from E2 reaches L4 (106 m): 38 kPa side-on. Damage probability: blast 4 %, fragment hit 11 %.",
+   "from": "E2",
+   "kPa": 38.136078250765166,
+   "Pb": 0.03893387709337294,
+   "Pf": 0.109095882579889
+  },
+  {
+   "t": 3125.5,
+   "type": "fireball",
+   "sphere": "E2",
+   "text": "Fireball: diameter 584 m, duration 26 s, rises to 438 m, surface emissive power 400 kW/m².",
+   "fb": {
+    "kind": "fireball",
+    "id": "FB_E2",
+    "x": -14,
+    "y": -45.25,
+    "Dmax": 584.2577538096497,
+    "H": 438.1933153572372,
+    "dur": 26.095257911633965,
+    "SEP": 400000,
+    "frad": 0.36489508734247844,
+    "t0": 3125,
+    "M": 1022184.9289879977
+   }
+  },
+  {
+   "t": 3126,
+   "type": "rupture",
+   "sphere": "E4",
+   "text": "E4 shell fails (blast/fragment damage from E2, P=100 %). Contents at 18.4 barg, -30.0 °C, 1062 t.",
+   "cause": "blast/fragment damage from E2, P=100 %"
+  },
+  {
+   "t": 3126,
+   "type": "bleve",
+   "sphere": "E4",
+   "text": "BLEVE of E4: flash fraction 40 %, expansion energy 52.3 GJ (11.2 t TNT-eq. incl. ground reflection).",
+   "E_GJ": 52.303892605070835,
+   "W_TNT": 11176.04542843394
+  },
+  {
+   "t": 3126,
+   "type": "rupture",
+   "sphere": "E3",
+   "text": "E3 shell fails (blast/fragment damage from E2, P=100 %). Contents at 18.4 barg, -30.0 °C, 1062 t.",
+   "cause": "blast/fragment damage from E2, P=100 %"
+  },
+  {
+   "t": 3126,
+   "type": "bleve",
+   "sphere": "E3",
+   "text": "BLEVE of E3: flash fraction 40 %, expansion energy 52.3 GJ (11.2 t TNT-eq. incl. ground reflection).",
+   "E_GJ": 52.31313116032965,
+   "W_TNT": 11178.019478702916
+  },
+  {
+   "t": 3126,
+   "type": "rupture",
+   "sphere": "E1",
+   "text": "E1 shell fails (blast/fragment damage from E2, P=100 %). Contents at 18.4 barg, -30.0 °C, 1062 t.",
+   "cause": "blast/fragment damage from E2, P=100 %"
+  },
+  {
+   "t": 3126,
+   "type": "bleve",
+   "sphere": "E1",
+   "text": "BLEVE of E1: flash fraction 40 %, expansion energy 52.3 GJ (11.2 t TNT-eq. incl. ground reflection).",
+   "E_GJ": 52.31313116032965,
+   "W_TNT": 11178.019478702916
+  },
+  {
+   "t": 3126.0479167596886,
+   "type": "blast",
+   "sphere": "E3",
+   "text": "Blast from E4 reaches E3 (28 m): 217 kPa side-on. Damage probability: blast 100 %, fragment hit 38 %.",
+   "from": "E4",
+   "kPa": 217.01962626261192,
+   "Pb": 0.9999999959271946,
+   "Pf": 0.380574877747619
+  },
+  {
+   "t": 3126.1096765745424,
+   "type": "blast",
+   "sphere": "E1",
+   "text": "Blast from E3 reaches E1 (56 m): 138 kPa side-on. Damage probability: blast 100 %, fragment hit 21 %.",
+   "from": "E3",
+   "kPa": 137.73609540198885,
+   "Pb": 0.9999268352244922,
+   "Pf": 0.20569447803659524
+  },
+  {
+   "t": 3126.2,
+   "type": "fragments",
+   "sphere": "E4",
+   "text": "10 large shell fragments projected; initial velocity ≈ 86 m/s, maximum range (no drag) ≈ 757 m."
+  },
+  {
+   "t": 3126.2,
+   "type": "fragments",
+   "sphere": "E3",
+   "text": "10 large shell fragments projected; initial velocity ≈ 86 m/s, maximum range (no drag) ≈ 757 m."
+  },
+  {
+   "t": 3126.2,
+   "type": "fragments",
+   "sphere": "E1",
+   "text": "10 large shell fragments projected; initial velocity ≈ 86 m/s, maximum range (no drag) ≈ 757 m."
+  },
+  {
+   "t": 3126.2005142250446,
+   "type": "blast",
+   "sphere": "E1",
+   "text": "Blast from E4 reaches E1 (84 m): 54 kPa side-on. Damage probability: blast 40 %, fragment hit 14 %.",
+   "from": "E4",
+   "kPa": 54.08248965737057,
+   "Pb": 0.4010966922484619,
+   "Pf": 0.1370432069517854
+  },
+  {
+   "t": 3126.220982229312,
+   "type": "blast",
+   "sphere": "L3",
+   "text": "Blast from E3 reaches L3 (91 m): 46 kPa side-on. Damage probability: blast 18 %, fragment hit 13 %.",
+   "from": "E3",
+   "kPa": 46.44704456599452,
+   "Pb": 0.1815364507201108,
+   "Pf": 0.12670912930933353
+  },
+  {
+   "t": 3126.220982229312,
+   "type": "blast",
+   "sphere": "L1",
+   "text": "Blast from E1 reaches L1 (91 m): 46 kPa side-on. Damage probability: blast 18 %, fragment hit 13 %.",
+   "from": "E1",
+   "kPa": 46.44704456599452,
+   "Pb": 0.1815364507201108,
+   "Pf": 0.12670912930933353
+  },
+  {
+   "t": 3126.2209859004815,
+   "type": "blast",
+   "sphere": "L4",
+   "text": "Blast from E4 reaches L4 (91 m): 46 kPa side-on. Damage probability: blast 18 %, fragment hit 13 %.",
+   "from": "E4",
+   "kPa": 46.44157373646743,
+   "Pb": 0.1814019312455477,
+   "Pf": 0.12670629223753815
+  },
+  {
+   "t": 3126.2341851850188,
+   "type": "blast",
+   "sphere": "L2",
+   "text": "Blast from E3 reaches L2 (95 m): 42 kPa side-on. Damage probability: blast 10 %, fragment hit 12 %.",
+   "from": "E3",
+   "kPa": 42.438628822231706,
+   "Pb": 0.09674499445352619,
+   "Pf": 0.12068447626828371
+  },
+  {
+   "t": 3126.2341851850188,
+   "type": "blast",
+   "sphere": "L4",
+   "text": "Blast from E3 reaches L4 (95 m): 42 kPa side-on. Damage probability: blast 10 %, fragment hit 12 %.",
+   "from": "E3",
+   "kPa": 42.438628822231706,
+   "Pb": 0.09674499445352619,
+   "Pf": 0.12068447626828371
+  },
+  {
+   "t": 3126.2341851850188,
+   "type": "blast",
+   "sphere": "L2",
+   "text": "Blast from E1 reaches L2 (95 m): 42 kPa side-on. Damage probability: blast 10 %, fragment hit 12 %.",
+   "from": "E1",
+   "kPa": 42.438628822231706,
+   "Pb": 0.09674499445352619,
+   "Pf": 0.12068447626828371
+  },
+  {
+   "t": 3126.2341887328434,
+   "type": "blast",
+   "sphere": "L3",
+   "text": "Blast from E4 reaches L3 (95 m): 42 kPa side-on. Damage probability: blast 10 %, fragment hit 12 %.",
+   "from": "E4",
+   "kPa": 42.43376131448666,
+   "Pb": 0.09665994606290251,
+   "Pf": 0.12068161962411705
+  },
+  {
+   "t": 3126.270203528532,
+   "type": "blast",
+   "sphere": "L1",
+   "text": "Blast from E3 reaches L1 (106 m): 34 kPa side-on. Damage probability: blast 1 %, fragment hit 11 %.",
+   "from": "E3",
+   "kPa": 34.090537080662706,
+   "Pb": 0.01226372499815318,
+   "Pf": 0.10636774415411299
+  },
+  {
+   "t": 3126.270203528532,
+   "type": "blast",
+   "sphere": "L3",
+   "text": "Blast from E1 reaches L3 (106 m): 34 kPa side-on. Damage probability: blast 1 %, fragment hit 11 %.",
+   "from": "E1",
+   "kPa": 34.090537080662706,
+   "Pb": 0.01226372499815318,
+   "Pf": 0.10636774415411299
+  },
+  {
+   "t": 3126.2702067621904,
+   "type": "blast",
+   "sphere": "L2",
+   "text": "Blast from E4 reaches L2 (106 m): 34 kPa side-on. Damage probability: blast 1 %, fragment hit 11 %.",
+   "from": "E4",
+   "kPa": 34.08689177589048,
+   "Pb": 0.012248995358408458,
+   "Pf": 0.10636484099898613
+  },
+  {
+   "t": 3126.3217884562405,
+   "type": "blast",
+   "sphere": "L4",
+   "text": "Blast from E1 reaches L4 (123 m): 26 kPa side-on. Damage probability: blast 0 %, fragment hit 9 %.",
+   "from": "E1",
+   "kPa": 26.34032008375941,
+   "Pb": 0.0003820059509704922,
+   "Pf": 0.09007335265995875
+  },
+  {
+   "t": 3126.321791316074,
+   "type": "blast",
+   "sphere": "L1",
+   "text": "Blast from E4 reaches L1 (123 m): 26 kPa side-on. Damage probability: blast 0 %, fragment hit 9 %.",
+   "from": "E4",
+   "kPa": 26.337750746913027,
+   "Pb": 0.0003814215417281923,
+   "Pf": 0.09007039656902305
+  },
+  {
+   "t": 3126.5,
+   "type": "fireball",
+   "sphere": "E4",
+   "text": "Fireball: diameter 592 m, duration 26 s, rises to 444 m, surface emissive power 400 kW/m².",
+   "fb": {
+    "kind": "fireball",
+    "id": "FB_E4",
+    "x": 42,
+    "y": -45.25,
+    "Dmax": 591.7801459885504,
+    "H": 443.8351094914128,
+    "dur": 26.262710508544632,
+    "SEP": 400000,
+    "frad": 0.33362111641034925,
+    "t0": 3126,
+    "M": 1062177.7291244196
+   }
+  },
+  {
+   "t": 3126.5,
+   "type": "fireball",
+   "sphere": "E3",
+   "text": "Fireball: diameter 592 m, duration 26 s, rises to 444 m, surface emissive power 400 kW/m².",
+   "fb": {
+    "kind": "fireball",
+    "id": "FB_E3",
+    "x": 14,
+    "y": -45.25,
+    "Dmax": 591.7801626238157,
+    "H": 443.8351219678618,
+    "dur": 26.262710877674248,
+    "SEP": 400000,
+    "frad": 0.3336452521251071,
+    "t0": 3126,
+    "M": 1062177.8186996223
+   }
+  },
+  {
+   "t": 3126.5,
+   "type": "fireball",
+   "sphere": "E1",
+   "text": "Fireball: diameter 592 m, duration 26 s, rises to 444 m, surface emissive power 400 kW/m².",
+   "fb": {
+    "kind": "fireball",
+    "id": "FB_E1",
+    "x": -42,
+    "y": -45.25,
+    "Dmax": 591.7801626238157,
+    "H": 443.8351219678618,
+    "dur": 26.262710877674248,
+    "SEP": 400000,
+    "frad": 0.3336452521251071,
+    "t0": 3126,
+    "M": 1062177.8186996223
+   }
+  },
+  {
+   "t": 3127,
+   "type": "pool",
+   "sphere": "E2",
+   "text": "Rain-out 54 t forms a 46 m pool fire."
+  },
+  {
+   "t": 3128,
+   "type": "pool",
+   "sphere": "E4",
+   "text": "Rain-out 203 t forms a 46 m pool fire."
+  },
+  {
+   "t": 3128,
+   "type": "pool",
+   "sphere": "E3",
+   "text": "Rain-out 203 t forms a 46 m pool fire."
+  },
+  {
+   "t": 3128,
+   "type": "pool",
+   "sphere": "E1",
+   "text": "Rain-out 203 t forms a 46 m pool fire."
+  },
+  {
+   "t": 3151.095257911634,
+   "type": "fireball_end",
+   "sphere": "E2",
+   "text": "Fireball from E2 burns out."
+  },
+  {
+   "t": 3152.262710508545,
+   "type": "fireball_end",
+   "sphere": "E4",
+   "text": "Fireball from E4 burns out."
+  },
+  {
+   "t": 3152.262710877674,
+   "type": "fireball_end",
+   "sphere": "E3",
+   "text": "Fireball from E3 burns out."
+  },
+  {
+   "t": 3152.262710877674,
+   "type": "fireball_end",
+   "sphere": "E1",
+   "text": "Fireball from E1 burns out."
+  },
+  {
+   "t": 3156,
+   "type": "leak_fire",
+   "sphere": "L4",
+   "text": "L4: blast damage to bottom piping (P=14 %) leads to a leak and a 15 m pool fire under the sphere."
+  },
+  {
+   "t": 3156,
+   "type": "leak_fire",
+   "sphere": "L3",
+   "text": "L3: blast damage to bottom piping (P=31 %) leads to a leak and a 15 m pool fire under the sphere."
+  },
+  {
+   "t": 3156,
+   "type": "leak_fire",
+   "sphere": "L2",
+   "text": "L2: blast damage to bottom piping (P=44 %) leads to a leak and a 15 m pool fire under the sphere."
+  },
+  {
+   "t": 3156,
+   "type": "leak_fire",
+   "sphere": "L1",
+   "text": "L1: blast damage to bottom piping (P=31 %) leads to a leak and a 15 m pool fire under the sphere."
+  },
+  {
+   "t": 3447,
+   "type": "wall",
+   "sphere": "L2",
+   "text": "L2: vapour-space wall reaches 300 °C; liquid level 76 %, steel strength 100 % of ambient."
+  },
+  {
+   "t": 3448,
+   "type": "wall",
+   "sphere": "L1",
+   "text": "L1: vapour-space wall reaches 300 °C; liquid level 76 %, steel strength 100 % of ambient."
+  },
+  {
+   "t": 3448,
+   "type": "wall",
+   "sphere": "L3",
+   "text": "L3: vapour-space wall reaches 300 °C; liquid level 76 %, steel strength 100 % of ambient."
+  },
+  {
+   "t": 3450,
+   "type": "wall",
+   "sphere": "L4",
+   "text": "L4: vapour-space wall reaches 300 °C; liquid level 76 %, steel strength 100 % of ambient."
+  },
+  {
+   "t": 3828,
+   "type": "wall",
+   "sphere": "L1",
+   "text": "L1: vapour-space wall reaches 500 °C; liquid level 76 %, steel strength 78 % of ambient."
+  },
+  {
+   "t": 3828,
+   "type": "wall",
+   "sphere": "L2",
+   "text": "L2: vapour-space wall reaches 500 °C; liquid level 76 %, steel strength 78 % of ambient."
+  },
+  {
+   "t": 3828,
+   "type": "wall",
+   "sphere": "L3",
+   "text": "L3: vapour-space wall reaches 500 °C; liquid level 76 %, steel strength 78 % of ambient."
+  },
+  {
+   "t": 3830,
+   "type": "wall",
+   "sphere": "L4",
+   "text": "L4: vapour-space wall reaches 500 °C; liquid level 76 %, steel strength 78 % of ambient."
+  },
+  {
+   "t": 4826,
+   "type": "rupture",
+   "sphere": "L2",
+   "text": "L2 shell fails (overheated vapour-space wall 723 °C, stress 53 MPa ≥ strength 53 MPa). Contents at 3.3 barg, 37.5 °C, 1392 t.",
+   "cause": "overheated vapour-space wall 723 °C, stress 53 MPa ≥ strength 53 MPa"
+  },
+  {
+   "t": 4826,
+   "type": "bleve",
+   "sphere": "L2",
+   "text": "BLEVE of L2: flash fraction 25 %, expansion energy 22.7 GJ (4.8 t TNT-eq. incl. ground reflection).",
+   "E_GJ": 22.658977122443325,
+   "W_TNT": 4841.6617782998555
+  },
+  {
+   "t": 4826.062302879082,
+   "type": "blast",
+   "sphere": "L1",
+   "text": "Blast from L2 reaches L1 (28 m): 80 kPa side-on. Damage probability: blast 93 %, fragment hit 38 %.",
+   "from": "L2",
+   "kPa": 80.07908420642588,
+   "Pb": 0.9263359280231928,
+   "Pf": 0.3813592492022376
+  },
+  {
+   "t": 4826.062302879082,
+   "type": "blast",
+   "sphere": "L3",
+   "text": "Blast from L2 reaches L3 (28 m): 80 kPa side-on. Damage probability: blast 93 %, fragment hit 38 %.",
+   "from": "L2",
+   "kPa": 80.07908420642588,
+   "Pb": 0.9263359280231928,
+   "Pf": 0.3813592492022376
+  },
+  {
+   "t": 4826.127534707733,
+   "type": "blast",
+   "sphere": "L4",
+   "text": "Blast from L2 reaches L4 (56 m): 71 kPa side-on. Damage probability: blast 82 %, fragment hit 21 %.",
+   "from": "L2",
+   "kPa": 71.07577957671035,
+   "Pb": 0.8244876294111471,
+   "Pf": 0.20669772148090115
+  },
+  {
+   "t": 4826.2,
+   "type": "fragments",
+   "sphere": "L2",
+   "text": "10 large shell fragments projected; initial velocity ≈ 89 m/s, maximum range (no drag) ≈ 813 m."
+  },
+  {
+   "t": 4826.5,
+   "type": "fireball",
+   "sphere": "L2",
+   "text": "Fireball: diameter 648 m, duration 27 s, rises to 486 m, surface emissive power 358 kW/m².",
+   "fb": {
+    "kind": "fireball",
+    "id": "FB_L2",
+    "x": -14,
+    "y": 45.25,
+    "Dmax": 647.5730887063588,
+    "H": 485.67981652976914,
+    "dur": 27.472852053263683,
+    "SEP": 358205.05347325624,
+    "frad": 0.2056280300063417,
+    "t0": 4826,
+    "M": 1391817.8325422413
+   }
+  },
+  {
+   "t": 4827,
+   "type": "rupture",
+   "sphere": "L4",
+   "text": "L4 shell fails (blast/fragment damage from L2, P=86 %). Contents at 3.2 barg, 37.2 °C, 1392 t.",
+   "cause": "blast/fragment damage from L2, P=86 %"
+  },
+  {
+   "t": 4827,
+   "type": "bleve",
+   "sphere": "L4",
+   "text": "BLEVE of L4: flash fraction 25 %, expansion energy 22.4 GJ (4.8 t TNT-eq. incl. ground reflection).",
+   "E_GJ": 22.41131613207748,
+   "W_TNT": 4788.7427632644185
+  },
+  {
+   "t": 4827,
+   "type": "rupture",
+   "sphere": "L3",
+   "text": "L3 shell fails (blast/fragment damage from L2, P=95 %). Contents at 3.3 barg, 37.5 °C, 1392 t.",
+   "cause": "blast/fragment damage from L2, P=95 %"
+  },
+  {
+   "t": 4827,
+   "type": "bleve",
+   "sphere": "L3",
+   "text": "BLEVE of L3: flash fraction 25 %, expansion energy 22.7 GJ (4.8 t TNT-eq. incl. ground reflection).",
+   "E_GJ": 22.651327031000463,
+   "W_TNT": 4840.027143376167
+  },
+  {
+   "t": 4827,
+   "type": "rupture",
+   "sphere": "L1",
+   "text": "L1 shell fails (blast/fragment damage from L2, P=95 %). Contents at 3.2 barg, 37.2 °C, 1392 t.",
+   "cause": "blast/fragment damage from L2, P=95 %"
+  },
+  {
+   "t": 4827,
+   "type": "bleve",
+   "sphere": "L1",
+   "text": "BLEVE of L1: flash fraction 25 %, expansion energy 22.4 GJ (4.8 t TNT-eq. incl. ground reflection).",
+   "E_GJ": 22.42179401003451,
+   "W_TNT": 4790.981626075751
+  },
+  {
+   "t": 4827.062406485777,
+   "type": "blast",
+   "sphere": "L3",
+   "text": "Blast from L4 reaches L3 (28 m): 79 kPa side-on. Damage probability: blast 92 %, fragment hit 38 %.",
+   "from": "L4",
+   "kPa": 79.42122688620523,
+   "Pb": 0.9212185079090268,
+   "Pf": 0.3812421394507116
+  },
+  {
+   "t": 4827.127540712744,
+   "type": "blast",
+   "sphere": "L1",
+   "text": "Blast from L3 reaches L1 (56 m): 71 kPa side-on. Damage probability: blast 82 %, fragment hit 21 %.",
+   "from": "L3",
+   "kPa": 71.05795544021436,
+   "Pb": 0.8242070247918989,
+   "Pf": 0.2066931322900134
+  },
+  {
+   "t": 4827.2,
+   "type": "fragments",
+   "sphere": "L4",
+   "text": "10 large shell fragments projected; initial velocity ≈ 89 m/s, maximum range (no drag) ≈ 804 m."
+  },
+  {
+   "t": 4827.2,
+   "type": "fragments",
+   "sphere": "L3",
+   "text": "10 large shell fragments projected; initial velocity ≈ 89 m/s, maximum range (no drag) ≈ 813 m."
+  },
+  {
+   "t": 4827.2,
+   "type": "fragments",
+   "sphere": "L1",
+   "text": "10 large shell fragments projected; initial velocity ≈ 89 m/s, maximum range (no drag) ≈ 805 m."
+  },
+  {
+   "t": 4827.215179297771,
+   "type": "blast",
+   "sphere": "L1",
+   "text": "Blast from L4 reaches L1 (84 m): 31 kPa side-on. Damage probability: blast 0 %, fragment hit 14 %.",
+   "from": "L4",
+   "kPa": 31.397992583590792,
+   "Pb": 0.004593501865343784,
+   "Pf": 0.13797280763916298
+  },
+  {
+   "t": 4827.5,
+   "type": "fireball",
+   "sphere": "L4",
+   "text": "Fireball: diameter 648 m, duration 27 s, rises to 486 m, surface emissive power 357 kW/m².",
+   "fb": {
+    "kind": "fireball",
+    "id": "FB_L4",
+    "x": 42,
+    "y": 45.25,
+    "Dmax": 647.5705436625716,
+    "H": 485.67790774692867,
+    "dur": 27.472798067326533,
+    "SEP": 357133.1863597337,
+    "frad": 0.2050131262999565,
+    "t0": 4827,
+    "M": 1391801.4225486764
+   }
+  },
+  {
+   "t": 4827.5,
+   "type": "fireball",
+   "sphere": "L3",
+   "text": "Fireball: diameter 648 m, duration 27 s, rises to 486 m, surface emissive power 358 kW/m².",
+   "fb": {
+    "kind": "fireball",
+    "id": "FB_L3",
+    "x": 14,
+    "y": 45.25,
+    "Dmax": 647.5730109764037,
+    "H": 485.6797582323028,
+    "dur": 27.472850404443143,
+    "SEP": 358172.0447561362,
+    "frad": 0.20560909365357152,
+    "t0": 4827,
+    "M": 1391817.3313512874
+   }
+  },
+  {
+   "t": 4827.5,
+   "type": "fireball",
+   "sphere": "L1",
+   "text": "Fireball: diameter 648 m, duration 27 s, rises to 486 m, surface emissive power 357 kW/m².",
+   "fb": {
+    "kind": "fireball",
+    "id": "FB_L1",
+    "x": -42,
+    "y": 45.25,
+    "Dmax": 647.5706525333136,
+    "H": 485.6779893999852,
+    "dur": 27.472800376714922,
+    "SEP": 357178.6710106788,
+    "frad": 0.20503921963256916,
+    "t0": 4827,
+    "M": 1391802.124525383
+   }
+  },
+  {
+   "t": 4828,
+   "type": "pool",
+   "sphere": "L2",
+   "text": "Rain-out 684 t forms a 46 m pool fire."
+  },
+  {
+   "t": 4829,
+   "type": "pool",
+   "sphere": "L4",
+   "text": "Rain-out 690 t forms a 46 m pool fire."
+  },
+  {
+   "t": 4829,
+   "type": "pool",
+   "sphere": "L3",
+   "text": "Rain-out 684 t forms a 46 m pool fire."
+  },
+  {
+   "t": 4829,
+   "type": "pool",
+   "sphere": "L1",
+   "text": "Rain-out 690 t forms a 46 m pool fire."
+  },
+  {
+   "t": 4853.4728520532635,
+   "type": "fireball_end",
+   "sphere": "L2",
+   "text": "Fireball from L2 burns out."
+  },
+  {
+   "t": 4854.472798067327,
+   "type": "fireball_end",
+   "sphere": "L4",
+   "text": "Fireball from L4 burns out."
+  },
+  {
+   "t": 4854.472800376715,
+   "type": "fireball_end",
+   "sphere": "L1",
+   "text": "Fireball from L1 burns out."
+  },
+  {
+   "t": 4854.472850404443,
+   "type": "fireball_end",
+   "sphere": "L3",
+   "text": "Fireball from L3 burns out."
+  },
+  {
+   "t": 10152,
+   "type": "end",
+   "sphere": null,
+   "text": "All fires burnt out. No further escalation predicted."
+  }
+ ],
+ "results": [
+  {
+   "id": "E1",
+   "tag": "TK-E1",
+   "service": "ethylene",
+   "role": "domino",
+   "t_jacket_s": 3033,
+   "t_psv_s": null,
+   "t_fail_s": 3126,
+   "cause": "blast/fragment damage from E2, P=100 %",
+   "TwMax_C": -27,
+   "Pmax_barg": 18.36,
+   "qmax_kW": 9.9,
+   "kPa_received": 247.9,
+   "P_blast": 1,
+   "P_frag": 0.382,
+   "cozzani_ttf_s": 10102,
+   "P_rad_escalation": 0,
+   "vented_t": 0
+  },
+  {
+   "id": "E2",
+   "tag": "TK-E2",
+   "service": "ethylene",
+   "role": "initiator",
+   "t_jacket_s": 291,
+   "t_psv_s": 1615,
+   "t_fail_s": 3125,
+   "cause": "overheated vapour-space wall 616 °C, stress 149 MPa ≥ strength 149 MPa",
+   "TwMax_C": 616,
+   "Pmax_barg": 24.62,
+   "qmax_kW": 100,
+   "kPa_received": 217,
+   "P_blast": 1,
+   "P_frag": 0.381,
+   "cozzani_ttf_s": 1129,
+   "P_rad_escalation": 0.119,
+   "vented_t": 43.4
+  },
+  {
+   "id": "E3",
+   "tag": "TK-E3",
+   "service": "ethylene",
+   "role": "domino",
+   "t_jacket_s": 3033,
+   "t_psv_s": null,
+   "t_fail_s": 3126,
+   "cause": "blast/fragment damage from E2, P=100 %",
+   "TwMax_C": -27,
+   "Pmax_barg": 18.36,
+   "qmax_kW": 162.9,
+   "kPa_received": 247.9,
+   "P_blast": 1,
+   "P_frag": 0.382,
+   "cozzani_ttf_s": 711,
+   "P_rad_escalation": 0.373,
+   "vented_t": 0
+  },
+  {
+   "id": "E4",
+   "tag": "TK-E4 (future slot, tag assumed)",
+   "service": "ethylene",
+   "role": "domino",
+   "t_jacket_s": null,
+   "t_psv_s": null,
+   "t_fail_s": 3126,
+   "cause": "blast/fragment damage from E2, P=100 %",
+   "TwMax_C": -30,
+   "Pmax_barg": 18.36,
+   "qmax_kW": 26.6,
+   "kPa_received": 217,
+   "P_blast": 1,
+   "P_frag": 0.381,
+   "cozzani_ttf_s": 3963,
+   "P_rad_escalation": 0,
+   "vented_t": 0
+  },
+  {
+   "id": "L1",
+   "tag": "TK-L1",
+   "service": "lpg",
+   "role": "domino",
+   "t_jacket_s": null,
+   "t_psv_s": null,
+   "t_fail_s": 4827,
+   "cause": "blast/fragment damage from L2, P=95 %",
+   "TwMax_C": 723,
+   "Pmax_barg": 3.22,
+   "qmax_kW": 407.2,
+   "kPa_received": 80.1,
+   "P_blast": 0.926,
+   "P_frag": 0.381,
+   "cozzani_ttf_s": 299,
+   "P_rad_escalation": 0.9,
+   "vented_t": 0
+  },
+  {
+   "id": "L2",
+   "tag": "TK-L2",
+   "service": "lpg",
+   "role": "domino",
+   "t_jacket_s": null,
+   "t_psv_s": null,
+   "t_fail_s": 4826,
+   "cause": "overheated vapour-space wall 723 °C, stress 53 MPa ≥ strength 53 MPa",
+   "TwMax_C": 723,
+   "Pmax_barg": 3.26,
+   "qmax_kW": 407.6,
+   "kPa_received": 80.1,
+   "P_blast": 0.926,
+   "P_frag": 0.381,
+   "cozzani_ttf_s": 299,
+   "P_rad_escalation": 0.9,
+   "vented_t": 0
+  },
+  {
+   "id": "L3",
+   "tag": "TK-L3",
+   "service": "lpg",
+   "role": "domino",
+   "t_jacket_s": null,
+   "t_psv_s": null,
+   "t_fail_s": 4827,
+   "cause": "blast/fragment damage from L2, P=95 %",
+   "TwMax_C": 723,
+   "Pmax_barg": 3.25,
+   "qmax_kW": 407.6,
+   "kPa_received": 80.1,
+   "P_blast": 0.926,
+   "P_frag": 0.381,
+   "cozzani_ttf_s": 299,
+   "P_rad_escalation": 0.9,
+   "vented_t": 0
+  },
+  {
+   "id": "L4",
+   "tag": "TK-L4",
+   "service": "lpg",
+   "role": "domino",
+   "t_jacket_s": null,
+   "t_psv_s": null,
+   "t_fail_s": 4827,
+   "cause": "blast/fragment damage from L2, P=86 %",
+   "TwMax_C": 722,
+   "Pmax_barg": 3.22,
+   "qmax_kW": 407,
+   "kPa_received": 80.1,
+   "P_blast": 0.926,
+   "P_frag": 0.381,
+   "cozzani_ttf_s": 299,
+   "P_rad_escalation": 0.9,
+   "vented_t": 0
+  }
+ ],
+ "equipment": [
+  {
+   "id": "P_SA",
+   "kind": "pump",
+   "kPa": 217,
+   "q_kW": 396.7,
+   "by": "E4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "P_SB",
+   "kind": "pump",
+   "kPa": 217,
+   "q_kW": 389.9,
+   "by": "E4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "comp_S",
+   "kind": "shelter",
+   "kPa": 217,
+   "q_kW": 400,
+   "by": "E4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "P_NA",
+   "kind": "pump",
+   "kPa": 79.4,
+   "q_kW": 355.5,
+   "by": "L4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "P_NB",
+   "kind": "pump",
+   "kPa": 79.4,
+   "q_kW": 354.1,
+   "by": "L4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "comp_N",
+   "kind": "shelter",
+   "kPa": 79.4,
+   "q_kW": 357.1,
+   "by": "L4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "V007",
+   "kind": "vessel",
+   "kPa": 217,
+   "q_kW": 396.5,
+   "by": "E4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "E007A",
+   "kind": "vessel",
+   "kPa": 217,
+   "q_kW": 395.3,
+   "by": "E4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "E007B",
+   "kind": "vessel",
+   "kPa": 217,
+   "q_kW": 398.3,
+   "by": "E4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "rack_main",
+   "kind": "rack",
+   "kPa": 247.9,
+   "q_kW": 400,
+   "by": "E2",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "rack_east",
+   "kind": "rack",
+   "kPa": 193.9,
+   "q_kW": 400,
+   "by": "E4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "rack_link_S",
+   "kind": "rack",
+   "kPa": 217,
+   "q_kW": 400,
+   "by": "E4",
+   "state": "collapse / displacement"
+  },
+  {
+   "id": "rack_link_N",
+   "kind": "rack",
+   "kPa": 79.4,
+   "q_kW": 357.1,
+   "by": "L4",
+   "state": "collapse / displacement"
+  }
+ ],
+ "bleves": [
+  {
+   "sphere": "E2",
+   "t": 3125,
+   "T_C": -19.472908541830908,
+   "P_barg": 24.617616482210014,
+   "m_liquid": 1003459.5811290015,
+   "m_vapour": 18725.347858996225,
+   "M": 1022184.9289879977,
+   "eL": 60779.498009972885,
+   "eV": 93655.04787139109,
+   "E": 62743492964.461105,
+   "flash": 0.4731823918561311,
+   "rainout": 53820.77166985679,
+   "W_TNT": 13406.729265910493,
+   "Ps0_kPa": 247.94002500252083,
+   "fireball": {
+    "kind": "fireball",
+    "id": "FB_E2",
+    "x": -14,
+    "y": -45.25,
+    "Dmax": 584.2577538096497,
+    "H": 438.1933153572372,
+    "dur": 26.095257911633965,
+    "SEP": 400000,
+    "frad": 0.36489508734247844,
+    "t0": 3125,
+    "M": 1022184.9289879977
+   },
+   "frag": {
+    "n": 10,
+    "v0": 94.36981269620837,
+    "Rmax": 908.1247468113423,
+    "KE": 2509739718.5784445
+   }
+  },
+  {
+   "sphere": "E4",
+   "t": 3126,
+   "T_C": -29.990619742494303,
+   "P_barg": 18.357905276938048,
+   "m_liquid": 1046841.4941304689,
+   "m_vapour": 15336.234993950777,
+   "M": 1062177.7291244196,
+   "eL": 48618.707818433206,
+   "eV": 91796.44614762373,
+   "E": 52303892605.07084,
+   "flash": 0.4031463933876763,
+   "rainout": 202780.74851593917,
+   "W_TNT": 11176.04542843394,
+   "Ps0_kPa": 217.01962626261192,
+   "fireball": {
+    "kind": "fireball",
+    "id": "FB_E4",
+    "x": 42,
+    "y": -45.25,
+    "Dmax": 591.7801459885504,
+    "H": 443.8351094914128,
+    "dur": 26.262710508544632,
+    "SEP": 400000,
+    "frad": 0.33362111641034925,
+    "t0": 3126,
+    "M": 1062177.7291244196
+   },
+   "frag": {
+    "n": 10,
+    "v0": 86.16199629187348,
+    "Rmax": 757.0260593577643,
+    "KE": 2092155704.2028337
+   }
+  },
+  {
+   "sphere": "E3",
+   "t": 3126,
+   "T_C": -29.98252807512471,
+   "P_barg": 18.36228498900185,
+   "m_liquid": 1046841.4941304689,
+   "m_vapour": 15336.324569153308,
+   "M": 1062177.8186996223,
+   "eL": 48627.48638164246,
+   "eV": 91799.09139336515,
+   "E": 52313131160.32964,
+   "flash": 0.40319813877607796,
+   "rainout": 202672.4100765217,
+   "W_TNT": 11178.019478702916,
+   "Ps0_kPa": 217.04381970931743,
+   "fireball": {
+    "kind": "fireball",
+    "id": "FB_E3",
+    "x": 14,
+    "y": -45.25,
+    "Dmax": 591.7801626238157,
+    "H": 443.8351219678618,
+    "dur": 26.262710877674248,
+    "SEP": 400000,
+    "frad": 0.3336452521251071,
+    "t0": 3126,
+    "M": 1062177.8186996223
+   },
+   "frag": {
+    "n": 10,
+    "v0": 86.16960545036095,
+    "Rmax": 757.1597745887613,
+    "KE": 2092525246.4131858
+   }
+  },
+  {
+   "sphere": "E1",
+   "t": 3126,
+   "T_C": -29.98252807512471,
+   "P_barg": 18.36228498900185,
+   "m_liquid": 1046841.4941304689,
+   "m_vapour": 15336.324569153308,
+   "M": 1062177.8186996223,
+   "eL": 48627.48638164246,
+   "eV": 91799.09139336515,
+   "E": 52313131160.32964,
+   "flash": 0.40319813877607796,
+   "rainout": 202672.4100765217,
+   "W_TNT": 11178.019478702916,
+   "Ps0_kPa": 217.04381970931743,
+   "fireball": {
+    "kind": "fireball",
+    "id": "FB_E1",
+    "x": -42,
+    "y": -45.25,
+    "Dmax": 591.7801626238157,
+    "H": 443.8351219678618,
+    "dur": 26.262710877674248,
+    "SEP": 400000,
+    "frad": 0.3336452521251071,
+    "t0": 3126,
+    "M": 1062177.8186996223
+   },
+   "frag": {
+    "n": 10,
+    "v0": 86.16960545036095,
+    "Rmax": 757.1597745887613,
+    "KE": 2092525246.4131858
+   }
+  },
+  {
+   "sphere": "L2",
+   "t": 4826,
+   "T_C": 37.487343482662105,
+   "P_barg": 3.2561856373319693,
+   "m_liquid": 1387849.6945219745,
+   "m_vapour": 3968.138020266672,
+   "M": 1391817.8325422413,
+   "eL": 16182.382411101658,
+   "eV": 50467.6590217635,
+   "E": 22658977122.443325,
+   "flash": 0.2534897603077087,
+   "rainout": 684238.3217069705,
+   "W_TNT": 4841.6617782998555,
+   "Ps0_kPa": 80.07908420642588,
+   "fireball": {
+    "kind": "fireball",
+    "id": "FB_L2",
+    "x": -14,
+    "y": 45.25,
+    "Dmax": 647.5730887063588,
+    "H": 485.67981652976914,
+    "dur": 27.472852053263683,
+    "SEP": 358205.05347325624,
+    "frad": 0.2056280300063417,
+    "t0": 4826,
+    "M": 1391817.8325422413
+   },
+   "frag": {
+    "n": 10,
+    "v0": 89.29205863866454,
+    "Rmax": 813.0270516364618,
+    "KE": 906359084.897733
+   }
+  },
+  {
+   "sphere": "L4",
+   "t": 4827,
+   "T_C": 37.151436854115985,
+   "P_barg": 3.2164147963720513,
+   "m_liquid": 1387849.6945219745,
+   "m_vapour": 3951.7280267017495,
+   "M": 1391801.4225486764,
+   "eL": 16005.450711952784,
+   "eV": 50144.202604114485,
+   "E": 22411316132.07748,
+   "flash": 0.25144806381379947,
+   "rainout": 689905.4574177274,
+   "W_TNT": 4788.7427632644185,
+   "Ps0_kPa": 79.42122688620523,
+   "fireball": {
+    "kind": "fireball",
+    "id": "FB_L4",
+    "x": 42,
+    "y": 45.25,
+    "Dmax": 647.5705436625716,
+    "H": 485.67790774692867,
+    "dur": 27.472798067326533,
+    "SEP": 357133.1863597337,
+    "frad": 0.2050131262999565,
+    "t0": 4827,
+    "M": 1391801.4225486764
+   },
+   "frag": {
+    "n": 10,
+    "v0": 88.80274002114065,
+    "Rmax": 804.1407244331444,
+    "KE": 896452645.2830992
+   }
+  },
+  {
+   "sphere": "L3",
+   "t": 4827,
+   "T_C": 37.47696710384587,
+   "P_barg": 3.2549570896446953,
+   "m_liquid": 1387849.6945219745,
+   "m_vapour": 3967.6368293127935,
+   "M": 1391817.3313512874,
+   "eL": 16176.916873422582,
+   "eV": 50457.715392321305,
+   "E": 22651327031.00046,
+   "flash": 0.2534266909472133,
+   "rainout": 684413.3832923649,
+   "W_TNT": 4840.027143376167,
+   "Ps0_kPa": 80.05882469497855,
+   "fireball": {
+    "kind": "fireball",
+    "id": "FB_L3",
+    "x": 14,
+    "y": 45.25,
+    "Dmax": 647.5730109764037,
+    "H": 485.6797582323028,
+    "dur": 27.472850404443143,
+    "SEP": 358172.0447561362,
+    "frad": 0.20560909365357152,
+    "t0": 4827,
+    "M": 1391817.3313512874
+   },
+   "frag": {
+    "n": 10,
+    "v0": 89.27698403763729,
+    "Rmax": 812.7525586063074,
+    "KE": 906053081.2400185
+   }
+  },
+  {
+   "sphere": "L1",
+   "t": 4827,
+   "T_C": 37.165647583947234,
+   "P_barg": 3.2180973254679768,
+   "m_liquid": 1387849.6945219745,
+   "m_vapour": 3952.4300034086828,
+   "M": 1391802.124525383,
+   "eL": 16012.935912783956,
+   "eV": 50157.9521728082,
+   "E": 22421794010.03451,
+   "flash": 0.25153443899906436,
+   "rainout": 689665.7058687591,
+   "W_TNT": 4790.981626075751,
+   "Ps0_kPa": 79.44914242411788,
+   "fireball": {
+    "kind": "fireball",
+    "id": "FB_L1",
+    "x": -42,
+    "y": 45.25,
+    "Dmax": 647.5706525333136,
+    "H": 485.6779893999852,
+    "dur": 27.472800376714922,
+    "SEP": 357178.6710106788,
+    "frad": 0.20503921963256916,
+    "t0": 4827,
+    "M": 1391802.124525383
+   },
+   "frag": {
+    "n": 10,
+    "v0": 88.82349640015055,
+    "Rmax": 804.5166813078429,
+    "KE": 896871760.4013805
+   }
+  }
+ ]
+}

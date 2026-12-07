@@ -1,0 +1,554 @@
+{
+ "base": {
+  "opts": {},
+  "results": [
+   {
+    "id": "E1",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=67 %",
+    "TwMax_C": -30,
+    "Pmax_barg": 18.36,
+    "kPa": 217
+   },
+   {
+    "id": "E2",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=100 %",
+    "TwMax_C": -30,
+    "Pmax_barg": 18.36,
+    "kPa": 217
+   },
+   {
+    "id": "E3",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=100 %",
+    "TwMax_C": -27,
+    "Pmax_barg": 18.36,
+    "kPa": 247.9
+   },
+   {
+    "id": "E4",
+    "t_psv_s": 1615,
+    "t_fail_s": 3125,
+    "cause": "overheated vapour-space wall 616 °C, stress 149 MPa ≥ strength 149 MPa",
+    "TwMax_C": 616,
+    "Pmax_barg": 24.62,
+    "kPa": 217
+   },
+   {
+    "id": "L1",
+    "t_psv_s": null,
+    "t_fail_s": 4828,
+    "cause": "blast/fragment damage from L3, P=86 %",
+    "TwMax_C": 722,
+    "Pmax_barg": 3.21,
+    "kPa": 80
+   },
+   {
+    "id": "L2",
+    "t_psv_s": null,
+    "t_fail_s": 4828,
+    "cause": "blast/fragment damage from L3, P=95 %",
+    "TwMax_C": 723,
+    "Pmax_barg": 3.25,
+    "kPa": 80.1
+   },
+   {
+    "id": "L3",
+    "t_psv_s": null,
+    "t_fail_s": 4827,
+    "cause": "overheated vapour-space wall 723 °C, stress 53 MPa ≥ strength 53 MPa",
+    "TwMax_C": 723,
+    "Pmax_barg": 3.26,
+    "kPa": 80
+   },
+   {
+    "id": "L4",
+    "t_psv_s": null,
+    "t_fail_s": 4828,
+    "cause": "blast/fragment damage from L3, P=95 %",
+    "TwMax_C": 723,
+    "Pmax_barg": 3.22,
+    "kPa": 80.1
+   }
+  ],
+  "bleves": [
+   {
+    "sphere": "E4",
+    "t": 3125,
+    "E_GJ": 62.743492964461105,
+    "W_TNT": 13406.729265910493
+   },
+   {
+    "sphere": "E3",
+    "t": 3126,
+    "E_GJ": 52.31313116032965,
+    "W_TNT": 11178.019478702916
+   },
+   {
+    "sphere": "E2",
+    "t": 3126,
+    "E_GJ": 52.303892605070835,
+    "W_TNT": 11176.04542843394
+   },
+   {
+    "sphere": "E1",
+    "t": 3126,
+    "E_GJ": 52.301555989403944,
+    "W_TNT": 11175.546151582039
+   },
+   {
+    "sphere": "L3",
+    "t": 4827,
+    "E_GJ": 22.652578812734337,
+    "W_TNT": 4840.294618105628
+   },
+   {
+    "sphere": "L4",
+    "t": 4828,
+    "E_GJ": 22.429692609749793,
+    "W_TNT": 4792.6693610576485
+   },
+   {
+    "sphere": "L2",
+    "t": 4828,
+    "E_GJ": 22.642147823625553,
+    "W_TNT": 4838.065774278964
+   },
+   {
+    "sphere": "L1",
+    "t": 4828,
+    "E_GJ": 22.400679156507593,
+    "W_TNT": 4786.469905236665
+   }
+  ],
+  "events": [
+   {
+    "t": 2296,
+    "type": "psv_cap",
+    "sphere": "E4"
+   }
+  ]
+ },
+ "engulf": {
+  "opts": {
+   "heatModel": "engulf"
+  },
+  "results": [
+   {
+    "id": "E1",
+    "t_psv_s": null,
+    "t_fail_s": 2348,
+    "cause": "blast/fragment damage from E4, P=92 %",
+    "TwMax_C": -30,
+    "Pmax_barg": 18.36,
+    "kPa": 217
+   },
+   {
+    "id": "E2",
+    "t_psv_s": null,
+    "t_fail_s": 2348,
+    "cause": "blast/fragment damage from E4, P=100 %",
+    "TwMax_C": -30,
+    "Pmax_barg": 18.36,
+    "kPa": 217
+   },
+   {
+    "id": "E3",
+    "t_psv_s": null,
+    "t_fail_s": 2348,
+    "cause": "blast/fragment damage from E4, P=100 %",
+    "TwMax_C": -30,
+    "Pmax_barg": 18.36,
+    "kPa": 309.6
+   },
+   {
+    "id": "E4",
+    "t_psv_s": 740,
+    "t_fail_s": 2347,
+    "cause": "overheated vapour-space wall 516 °C, stress 252 MPa ≥ strength 252 MPa",
+    "TwMax_C": 516,
+    "Pmax_barg": 41.82,
+    "kPa": 217
+   },
+   {
+    "id": "L1",
+    "t_psv_s": null,
+    "t_fail_s": 2349,
+    "cause": "blast/fragment damage from L3, P=64 %",
+    "TwMax_C": 36,
+    "Pmax_barg": 2.44,
+    "kPa": 65.7
+   },
+   {
+    "id": "L2",
+    "t_psv_s": null,
+    "t_fail_s": 2349,
+    "cause": "blast/fragment damage from L3, P=83 %",
+    "TwMax_C": 38,
+    "Pmax_barg": 2.44,
+    "kPa": 65.7
+   },
+   {
+    "id": "L3",
+    "t_psv_s": null,
+    "t_fail_s": 2348,
+    "cause": "blast/fragment damage from E4, P=61 %",
+    "TwMax_C": 37,
+    "Pmax_barg": 2.44,
+    "kPa": 65.7
+   },
+   {
+    "id": "L4",
+    "t_psv_s": null,
+    "t_fail_s": 2348,
+    "cause": "blast/fragment damage from E4, P=76 %",
+    "TwMax_C": 37,
+    "Pmax_barg": 2.44,
+    "kPa": 65.7
+   }
+  ],
+  "bleves": [
+   {
+    "sphere": "E4",
+    "t": 2347,
+    "E_GJ": 85.49796131210223,
+    "W_TNT": 18268.795152158596
+   },
+   {
+    "sphere": "L4",
+    "t": 2348,
+    "E_GJ": 17.467252366064002,
+    "W_TNT": 3732.3188816376073
+   },
+   {
+    "sphere": "L3",
+    "t": 2348,
+    "E_GJ": 17.461084245713675,
+    "W_TNT": 3731.000907203777
+   },
+   {
+    "sphere": "E3",
+    "t": 2348,
+    "E_GJ": 52.30660362732714,
+    "W_TNT": 11176.624706693834
+   },
+   {
+    "sphere": "E2",
+    "t": 2348,
+    "E_GJ": 52.30101829376484,
+    "W_TNT": 11175.43125935146
+   },
+   {
+    "sphere": "E1",
+    "t": 2348,
+    "E_GJ": 52.299308906058975,
+    "W_TNT": 11175.066005568156
+   },
+   {
+    "sphere": "L2",
+    "t": 2349,
+    "E_GJ": 17.450798710707247,
+    "W_TNT": 3728.803143313514
+   },
+   {
+    "sphere": "L1",
+    "t": 2349,
+    "E_GJ": 17.441171559194938,
+    "W_TNT": 3726.746059657038
+   }
+  ],
+  "events": [
+   {
+    "t": 913,
+    "type": "psv_cap",
+    "sphere": "E4"
+   },
+   {
+    "t": 1132,
+    "type": "psv_overacc",
+    "sphere": "E4"
+   },
+   {
+    "t": 1974,
+    "type": "liquid_full",
+    "sphere": "E4"
+   }
+  ]
+ },
+ "blast_conservative": {
+  "opts": {
+   "blastEff": 1
+  },
+  "results": [
+   {
+    "id": "E1",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=100 %",
+    "TwMax_C": -30,
+    "Pmax_barg": 18.36,
+    "kPa": 217
+   },
+   {
+    "id": "E2",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=100 %",
+    "TwMax_C": -30,
+    "Pmax_barg": 18.36,
+    "kPa": 247.9
+   },
+   {
+    "id": "E3",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=100 %",
+    "TwMax_C": -27,
+    "Pmax_barg": 18.36,
+    "kPa": 247.9
+   },
+   {
+    "id": "E4",
+    "t_psv_s": 1615,
+    "t_fail_s": 3125,
+    "cause": "overheated vapour-space wall 616 °C, stress 149 MPa ≥ strength 149 MPa",
+    "TwMax_C": 616,
+    "Pmax_barg": 24.62,
+    "kPa": 217
+   },
+   {
+    "id": "L1",
+    "t_psv_s": null,
+    "t_fail_s": 3127,
+    "cause": "blast/fragment damage from E1, P=90 %",
+    "TwMax_C": 36,
+    "Pmax_barg": 2.44,
+    "kPa": 76
+   },
+   {
+    "id": "L2",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=64 %",
+    "TwMax_C": 37,
+    "Pmax_barg": 2.44,
+    "kPa": 76
+   },
+   {
+    "id": "L3",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=93 %",
+    "TwMax_C": 39,
+    "Pmax_barg": 2.45,
+    "kPa": 78.6
+   },
+   {
+    "id": "L4",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=97 %",
+    "TwMax_C": 39,
+    "Pmax_barg": 2.45,
+    "kPa": 87.4
+   }
+  ],
+  "bleves": [
+   {
+    "sphere": "E4",
+    "t": 3125,
+    "E_GJ": 62.743492964461105,
+    "W_TNT": 26813.458531820987
+   },
+   {
+    "sphere": "L4",
+    "t": 3126,
+    "E_GJ": 17.48600440209938,
+    "W_TNT": 7472.651453888624
+   },
+   {
+    "sphere": "L3",
+    "t": 3126,
+    "E_GJ": 17.477687724841882,
+    "W_TNT": 7469.097318308496
+   },
+   {
+    "sphere": "L2",
+    "t": 3126,
+    "E_GJ": 17.463788351514932,
+    "W_TNT": 7463.157415177321
+   },
+   {
+    "sphere": "E3",
+    "t": 3126,
+    "E_GJ": 52.31313116032965,
+    "W_TNT": 22356.03895740583
+   },
+   {
+    "sphere": "E2",
+    "t": 3126,
+    "E_GJ": 52.303892605070835,
+    "W_TNT": 22352.09085686788
+   },
+   {
+    "sphere": "E1",
+    "t": 3126,
+    "E_GJ": 52.301555989403944,
+    "W_TNT": 22351.092303164078
+   },
+   {
+    "sphere": "L1",
+    "t": 3127,
+    "E_GJ": 17.450823745749133,
+    "W_TNT": 7457.616985362878
+   }
+  ],
+  "events": [
+   {
+    "t": 2296,
+    "type": "psv_cap",
+    "sphere": "E4"
+   }
+  ]
+ },
+ "pool_30m": {
+  "opts": {
+   "poolD": 30
+  },
+  "results": [
+   {
+    "id": "E1",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=67 %",
+    "TwMax_C": -30,
+    "Pmax_barg": 18.36,
+    "kPa": 217
+   },
+   {
+    "id": "E2",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=100 %",
+    "TwMax_C": -30,
+    "Pmax_barg": 18.36,
+    "kPa": 217.5
+   },
+   {
+    "id": "E3",
+    "t_psv_s": null,
+    "t_fail_s": 3126,
+    "cause": "blast/fragment damage from E4, P=100 %",
+    "TwMax_C": -21,
+    "Pmax_barg": 18.45,
+    "kPa": 247.9
+   },
+   {
+    "id": "E4",
+    "t_psv_s": 1615,
+    "t_fail_s": 3125,
+    "cause": "overheated vapour-space wall 616 °C, stress 149 MPa ≥ strength 149 MPa",
+    "TwMax_C": 616,
+    "Pmax_barg": 24.62,
+    "kPa": 217.5
+   },
+   {
+    "id": "L1",
+    "t_psv_s": null,
+    "t_fail_s": 4702,
+    "cause": "blast/fragment damage from L2, P=97 %",
+    "TwMax_C": 711,
+    "Pmax_barg": 3.45,
+    "kPa": 83.3
+   },
+   {
+    "id": "L2",
+    "t_psv_s": null,
+    "t_fail_s": 4701,
+    "cause": "blast/fragment damage from L4, P=89 %",
+    "TwMax_C": 711,
+    "Pmax_barg": 3.46,
+    "kPa": 83.4
+   },
+   {
+    "id": "L3",
+    "t_psv_s": null,
+    "t_fail_s": 4701,
+    "cause": "blast/fragment damage from L4, P=97 %",
+    "TwMax_C": 712,
+    "Pmax_barg": 3.46,
+    "kPa": 83.4
+   },
+   {
+    "id": "L4",
+    "t_psv_s": null,
+    "t_fail_s": 4700,
+    "cause": "overheated vapour-space wall 712 °C, stress 56 MPa ≥ strength 56 MPa",
+    "TwMax_C": 712,
+    "Pmax_barg": 3.46,
+    "kPa": 83.4
+   }
+  ],
+  "bleves": [
+   {
+    "sphere": "E4",
+    "t": 3125,
+    "E_GJ": 62.743492964461105,
+    "W_TNT": 13406.729265910493
+   },
+   {
+    "sphere": "E3",
+    "t": 3126,
+    "E_GJ": 52.5035706174966,
+    "W_TNT": 11218.711670405255
+   },
+   {
+    "sphere": "E2",
+    "t": 3126,
+    "E_GJ": 52.30549880012435,
+    "W_TNT": 11176.3886325052
+   },
+   {
+    "sphere": "E1",
+    "t": 3126,
+    "E_GJ": 52.30246233612957,
+    "W_TNT": 11175.739815412302
+   },
+   {
+    "sphere": "L4",
+    "t": 4700,
+    "E_GJ": 23.93611812237505,
+    "W_TNT": 5114.555154353643
+   },
+   {
+    "sphere": "L3",
+    "t": 4701,
+    "E_GJ": 23.924872480787094,
+    "W_TNT": 5112.152239484421
+   },
+   {
+    "sphere": "L2",
+    "t": 4701,
+    "E_GJ": 23.89982228177805,
+    "W_TNT": 5106.799632858558
+   },
+   {
+    "sphere": "L1",
+    "t": 4702,
+    "E_GJ": 23.874470675696728,
+    "W_TNT": 5101.382623012121
+   }
+  ],
+  "events": [
+   {
+    "t": 2296,
+    "type": "psv_cap",
+    "sphere": "E4"
+   }
+  ]
+ }
+}

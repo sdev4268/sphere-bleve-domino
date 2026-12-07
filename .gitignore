@@ -1,0 +1,11 @@
+# Third-party imagery and client source photos are never committed
+*.zip
+*.jpg
+*.jpeg
+*.JPG
+*.HEIC
+docs/P0_satellite_picks.png
+inputs/
+node_modules/
+__pycache__/
+.DS_Store

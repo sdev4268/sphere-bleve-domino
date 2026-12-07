@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sphere BLEVE Domino Model</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: neutral, factual incident reproduction (CSB style): no drama in the chrome, the 3D carries it.
+   IDEA: an investigation board: the reconstruction on the left, the evidence (tables, log, sources) on the right.
+   PICTURE: full-bleed 3D scene with a lower-third timestamped caption and a timeline of events.
+   COLOUR and TYPE: charcoal panel, steel greys, one fire accent (#ff6a1f); IBM Plex Sans.
+   LAYOUT: stage left, 380 px evidence panel right; stacks below 900 px. */
+:root{color-scheme:dark;--bg:#15181b;--panel:#1d2125;--line:#2e343a;--ink:#e9edf0;--mute:#98a2ab;--fire:#ff6a1f;--ok:#7cc48a;--warn:#ffb74d;--bad:#ff5252}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px/1.45 "IBM Plex Sans",system-ui,sans-serif}
+#app{display:grid;grid-template-columns:minmax(0,1fr) 390px;grid-template-rows:minmax(0,1fr) auto;height:100vh}
+#stage{position:relative;overflow:hidden;grid-row:1}
+#stage canvas{display:block}
+.labels{position:absolute;inset:0;pointer-events:none}
+.tag{font:500 11px/1 "IBM Plex Sans",sans-serif;color:#fff;background:rgba(20,24,28,.72);padding:3px 6px;border-radius:3px;white-space:nowrap}
+.dim{font:600 11px/1 "IBM Plex Sans",sans-serif;color:#1b1b1b;background:#ffd54a;padding:2px 5px;border-radius:2px;white-space:nowrap}
+.ring{font:500 11px/1 "IBM Plex Sans",sans-serif;color:#fff;background:rgba(0,0,0,.55);padding:2px 5px;border-radius:2px;white-space:nowrap}
+#stage.hideTags .tag,#stage.hideDims .dim,#stage.far .tag{display:none}
+#sphBody td:nth-child(2){white-space:nowrap}
+#hud{position:absolute;left:16px;top:14px;pointer-events:none}
+#hud h1{margin:0 0 6px;font-size:15px;font-weight:600;letter-spacing:.01em;text-shadow:0 1px 3px #000}
+#clock{font:600 30px/1 "IBM Plex Sans",sans-serif;font-variant-numeric:tabular-nums;text-shadow:0 1px 4px #000}
+#phase{margin-top:4px;color:#ffd0b5;font-weight:500;text-shadow:0 1px 3px #000}
+#caption{position:absolute;left:0;right:0;bottom:0;padding:14px 22px 16px;background:linear-gradient(transparent,rgba(8,10,12,.88) 30%);pointer-events:none}
+#caption p{margin:3px 0;max-width:980px;font-size:16px;text-shadow:0 1px 2px #000}
+#caption time{display:inline-block;min-width:96px;color:var(--fire);font-weight:600;font-variant-numeric:tabular-nums}
+#legend{position:absolute;right:12px;top:12px;background:rgba(20,24,28,.86);padding:10px 12px;border-radius:6px;font-size:12px;max-width:300px}
+#legend div{display:grid;grid-template-columns:14px 64px 1fr;gap:6px;align-items:center;margin:2px 0;white-space:nowrap}#legend span{color:var(--mute);white-space:normal}
+#legend i{width:14px;height:10px;display:inline-block;flex:none}#legend i.ln{height:2px;background:#ff9800}
+#legend .mt{display:block;margin-top:8px}
+#busy{position:absolute;inset:0;display:grid;place-items:center;background:rgba(10,12,14,.55);font-size:16px}
+#busy[hidden]{display:none}
+#transport{grid-column:1;display:flex;gap:12px;align-items:center;padding:10px 14px;background:var(--panel);border-top:1px solid var(--line)}
+#track{position:relative;flex:1;height:44px}
+#time{position:absolute;left:0;right:0;bottom:0;width:100%;margin:0;accent-color:var(--fire);height:24px}
+#markers{position:absolute;left:8px;right:8px;top:0;height:16px}
+.mk{position:absolute;top:0;width:4px;height:14px;padding:0;border:0;border-radius:1px;transform:translateX(-2px);cursor:pointer;background:#90a4ae}
+.mk.ignition,.mk.pool,.mk.leak_fire{background:var(--fire)}.mk.psv,.mk.psv_cap,.mk.psv_overacc{background:#4fc3f7}
+.mk.jacket,.mk.wall{background:#ffd54a}.mk.rupture,.mk.bleve,.mk.fireball{background:var(--bad);height:16px;width:5px}
+button,select{font:inherit;color:var(--ink);background:#2a3036;border:1px solid #3a4148;border-radius:5px;min-height:36px;padding:0 12px;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--fire);outline-offset:2px}
+#play{min-width:96px}
+#rate{min-width:46px;color:var(--mute);font-variant-numeric:tabular-nums}
+aside{grid-row:1 / span 2;grid-column:2;background:var(--panel);border-left:1px solid var(--line);overflow-y:auto;padding:14px 16px 30px}
+aside h2{font-size:13px;font-weight:600;margin:18px 0 8px;color:#cfd8dc;text-transform:none}
+aside h2:first-child{margin-top:0}
+aside h3{font-size:14px;margin:4px 0 8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.row label{display:flex;gap:6px;align-items:center}
+.grid2{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 10px;align-items:center}
+.grid2 select{width:100%}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}
+.chk label{display:flex;gap:6px;align-items:center;min-height:28px}
+input[type=checkbox]{width:16px;height:16px;accent-color:var(--fire)}
+table{border-collapse:collapse;width:100%;font-size:12px}
+th,td{padding:4px 5px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+thead th{color:var(--mute);font-weight:500}
+#sphBody tr{cursor:pointer}#sphBody tr.ok td:nth-child(2){color:var(--ok)}#sphBody tr.warn td:nth-child(2){color:var(--warn)}#sphBody tr.bad td:nth-child(2){color:var(--bad);font-weight:600}
+.kv th{color:var(--mute);font-weight:500;width:38%}
+.muted{color:var(--mute)}
+#log{list-style:none;margin:0;padding:0;max-height:300px;overflow-y:auto;font-size:12px}
+#log button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:5px 2px;min-height:0}
+#log time{color:var(--fire);font-variant-numeric:tabular-nums;margin-right:6px}
+#summary p{margin:4px 0}
+.scroll{overflow-x:auto}
+footer{color:var(--mute);font-size:12px;margin-top:16px}
+@media(max-width:900px){#app{grid-template-columns:1fr;grid-template-rows:62vh auto auto;height:auto}aside{grid-row:3;grid-column:1;border-left:0}#transport{grid-row:2}#caption p{font-size:14px}#clock{font-size:22px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <div id="hud"><h1>Pool fire → BLEVE → domino: 8-sphere storage area</h1><div id="clock">T+00:00:00</div><div id="phase">Loading</div></div>
+    <div id="legend" hidden></div>
+    <div id="caption" hidden></div>
+    <div id="busy"><span id="busyMsg">Loading 3D engine…</span></div>
+  </div>
+  <div id="transport">
+    <button id="play" aria-pressed="false">▶ Play</button>
+    <select id="speed" aria-label="Playback speed">
+      <option value="auto" selected>Auto (CSB pacing)</option><option value="1">1×</option><option value="10">10×</option><option value="60">60×</option><option value="300">300×</option>
+    </select>
+    <span id="rate"></span>
+    <div id="track"><div id="markers"></div><input id="time" type="range" min="0" max="100" value="0" step="1" aria-label="Simulation time"></div>
+  </div>
+  <aside>
+    <h2>Scenario</h2>
+    <div class="grid2">
+      <label for="ignition">Ignition sphere</label><select id="ignition"></select>
+      <label for="heat">Heat input</label><select id="heat"><option value="api521">API 521 wetted + flame (design basis)</option><option value="engulf">Full flame engulfment (sensitivity)</option></select>
+      <label for="blast">Blast energy</label><select id="blast"><option value="0.5">Best estimate (0.5 × isentropic)</option><option value="1">Conservative (isentropic)</option></select>
+    </div>
+    <p class="muted" id="runInfo"></p>
+    <div id="summary"></div>
+    <h2>Display</h2>
+    <div class="chk">
+      <label><input type="checkbox" id="contours"> Heat-flux contours</label>
+      <label><input type="checkbox" id="rings" checked> Overpressure rings</label>
+      <label><input type="checkbox" id="tags" checked> Tag overlay</label>
+      <label><input type="checkbox" id="dims"> Dimensions</label>
+      <label><input type="checkbox" id="captions" checked> Captions</label>
+      <label><input type="checkbox" id="director" checked> Director camera</label>
+    </div>
+    <div class="row">
+      <button data-shot="overview">Overview</button><button data-shot="plan">Plan</button><button data-shot="fire">Fire close-up</button><button data-shot="fb">Fireball track</button>
+    </div>
+    <h2>Sphere status at the current time</h2>
+    <div class="scroll"><table><thead><tr><th>Id</th><th>Status</th><th>barg</th><th>Tw °C</th><th>Lvl %</th><th>σ/σf %</th><th>kPa</th><th>Pb/Pf %</th></tr></thead><tbody id="sphBody"></tbody></table></div>
+    <p class="muted">Tw = hottest shell node. σ/σf = membrane stress / EN 1993-1-2 strength. kPa = peak side-on overpressure received. Pb/Pf = blast / fragment damage probability.</p>
+    <h2>Selected object</h2>
+    <div id="info"><p class="muted">Click any object to see its tag and source document.</p></div>
+    <h2>Event timeline</h2>
+    <ul id="log"></ul>
+    <h2>Pipe racks, pumps and equipment</h2>
+    <div class="scroll"><table><thead><tr><th>Item</th><th>kPa</th><th>kW/m²</th><th>Blast damage state</th></tr></thead><tbody id="eqBody"></tbody></table></div>
+    <footer><a href="docs.html" style="color:#ffb38a">Open the Stage A documents (A1–A5)</a>. Engineering correlations, not CFD. Documents: SBS-DB-001 (A1), SBS-DS-101…108 (A2), SBS-PP-001 (A3), SBS-PES-001 (A4), SBS-CCB-001 (A5). Values marked UNVERIFIED in the documents must be confirmed against the standards. Space = play/pause, ← → = ±60 s.</footer>
+  </aside>
+</div>
+<script type="importmap">
+{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/addons/"}}
+</script>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>
