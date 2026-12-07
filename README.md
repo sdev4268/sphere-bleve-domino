@@ -4,6 +4,10 @@ A dimensionally based 3D model of 8 storage spheres (4 semi-refrigerated ethylen
 
 > Screening-level consequence model (engineering correlations, not CFD). Values marked **UNVERIFIED** in the documents were not available from the official standard texts during this work and must be confirmed before any design or QRA use.
 
+## Online viewer
+
+https://sdev4268.github.io/sphere-bleve-domino/ (GitHub Pages: Settings → Pages → Deploy from branch `main`, folder `/ (root)`).
+
 ## Run it (no build step)
 
 **Option 1: double-click.** Open `dist/standalone.html` in Chrome, Edge or Firefox. It is a single file, works offline, and has everything embedded.
